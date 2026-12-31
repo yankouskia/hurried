@@ -38,7 +38,7 @@ Raw `worker_threads` is powerful but ceremonial: separate files, untyped `postMe
 
 ```mermaid
 flowchart LR
-    A[Main thread] -->|run('process', data)| B[Thread]
+    A[Main thread] -->|"run('process', data)"| B[Thread]
     B -->|emit progress| A
     A -.->|emit cancel| B
     B -->|Promise&lt;Result&gt;| A
